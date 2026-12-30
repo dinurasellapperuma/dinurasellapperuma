@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/wind.svg" width="100%" alt="Dinura Sellapperuma — a lone swordsman beneath a red sun, with maple leaves sweeping across the mountains">
+  <img src="./assets/mountain-pass.svg" width="100%" alt="Dinura Sellapperuma — a swordsman and a red fox walk through windswept grass beneath a vermilion sun">
 </p>
 
 <p align="center">
@@ -13,8 +13,8 @@
 </p>
 
 <picture>
-  <source media="(max-width: 560px)" srcset="./assets/moon-small.svg">
-  <img src="./assets/moon.svg" width="100%" alt="Tech stack — React, Next.js, Vue.js, Nuxt, TypeScript, JavaScript, PHP, Node.js, GSAP, Motion.dev, WordPress and WooCommerce">
+  <source media="(max-width: 560px)" srcset="./assets/crossing-small.svg">
+  <img src="./assets/crossing.svg" width="100%" alt="Tech stack — React, Next.js, Vue.js, Nuxt, TypeScript, JavaScript, PHP, Node.js, GSAP, Motion.dev, WordPress and WooCommerce">
 </picture>
 
 <details>
