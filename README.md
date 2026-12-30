@@ -1,15 +1,46 @@
-# 💫 About Me:
-Hi, I'm Dinura Sellapperuma, a freelance web developer passionate about building innovative web solutions. I specialize in WordPress plugin development, crafting seamless user experiences, and creating visually appealing web pages.<br>🎨 Fun Fact<br>Beyond web development, I run HAPPY T, a business that specializes in selling cute and aesthetic stationery. It's my way of blending creativity and fun with my tech world! 🖊️✨
+<p align="center">
+  <img src="./assets/wind.svg" width="100%" alt="Dinura Sellapperuma — a lone swordsman beneath a red sun, with maple leaves sweeping across the mountains">
+</p>
 
+<p align="center">
+  <strong>I'm Dinura (DIXY), a freelance full-stack developer from Sri Lanka.</strong><br>
+  I build animated websites, WordPress plugins and WooCommerce stores.<br>
+  I also run <a href="https://happyt.lk/"><strong>Happy T</strong></a>, a stationery shop where I get to use the tools I build.
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dixz_drs) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dinurasellapperuma) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/dinurasellapperuma/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/dixz_drs">Instagram</a>
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<picture>
+  <source media="(max-width: 560px)" srcset="./assets/moon-small.svg">
+  <img src="./assets/moon.svg" width="100%" alt="Tech stack — React, Next.js, Vue.js, Nuxt, TypeScript, JavaScript, PHP, Node.js, GSAP, Motion.dev, WordPress and WooCommerce">
+</picture>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<details>
+<summary><strong>All languages, frameworks and tools</strong></summary>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/dinurasellapperuma) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/DinuraSellapperuma) 
+- **Languages** · TypeScript, JavaScript, PHP, SQL
+- **Frontend** · HTML, CSS, React, Next.js, Vue.js, Nuxt
+- **Animation** · [GSAP](https://gsap.com/), ScrollTrigger, [Motion](https://motion.dev/)
+- **Backend** · Node.js, Express
+- **WordPress** · WooCommerce, Bricks Builder, ACF
+- **Data** · PostgreSQL, MySQL, MariaDB, Redis, Supabase
+- **Infrastructure** · Docker, Nginx, Cloudflare, Vercel
+- **Design and development** · Figma, Canva, Postman, Git, GitHub
+
+</details>
+
+<h3 align="center">Selected projects</h3>
+
+<p align="center">
+  <a href="https://github.com/dinurasellapperuma/bricks-child-theme-generator"><img src="./assets/bricks.svg" width="256" alt="Bricks Child Theme Generator — download a custom WordPress child theme as a ZIP"></a>
+  <a href="https://github.com/dinurasellapperuma/woocommerce-gift-option"><img src="./assets/gifts.svg" width="256" alt="WooCommerce Gift Options — offer gift wrapping and printed messages at checkout"></a>
+  <a href="https://github.com/dinurasellapperuma/happy_t_order_tracking"><img src="./assets/tracking.svg" width="256" alt="Happy T Order Tracking — track stationery deliveries in Sri Lanka"></a>
+</p>
+
+<p align="center">
+  <a href="https://buymeacoffee.com/dinurasellapperuma">Buy me a coffee</a> &nbsp;·&nbsp;
+  <a href="https://paypal.me/DinuraSellapperuma">PayPal</a>
+</p>
