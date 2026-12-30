@@ -1,21 +1,14 @@
-<p align="center">
-  <img src="./assets/mountain-pass.svg" width="100%" alt="Dinura Sellapperuma — a swordsman and a red fox walk through windswept grass beneath a vermilion sun">
-</p>
-
-<p align="center">
-  <strong>I'm Dinura (DIXY), a freelance full-stack developer from Sri Lanka.</strong><br>
-  I build animated websites, WordPress plugins and WooCommerce stores.
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/journey-mobile.svg">
+  <img src="./assets/journey.svg" width="100%" alt="Dinura Sellapperuma (DIXY), freelance full-stack developer from Sri Lanka. I build animated websites, WordPress plugins and WooCommerce stores. A swordsman and a fox walk from the mountain pass to a lantern-lit village and sail across a moonlit lake. My full tech stack is listed below.">
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dinurasellapperuma/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/dixz_drs">Instagram</a>
+  <a href="https://instagram.com/dixz_drs">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://buymeacoffee.com/dinurasellapperuma">Buy me a coffee</a> &nbsp;·&nbsp;
+  <a href="https://paypal.me/DinuraSellapperuma">PayPal</a>
 </p>
-
-<picture>
-  <source media="(max-width: 560px)" srcset="./assets/crossing-small.svg">
-  <img src="./assets/crossing.svg" width="100%" alt="Tech stack — React, Next.js, Vue.js, Nuxt, TypeScript, JavaScript, PHP, Node.js, GSAP, Motion.dev, WordPress and WooCommerce">
-</picture>
 
 <details>
 <summary><strong>All languages, frameworks and tools</strong></summary>
@@ -30,8 +23,3 @@
 - **Design and development** · Figma, Canva, Postman, Git, GitHub
 
 </details>
-
-<p align="center">
-  <a href="https://buymeacoffee.com/dinurasellapperuma">Buy me a coffee</a> &nbsp;·&nbsp;
-  <a href="https://paypal.me/DinuraSellapperuma">PayPal</a>
-</p>
