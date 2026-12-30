@@ -4,8 +4,7 @@
 
 <p align="center">
   <strong>I'm Dinura (DIXY), a freelance full-stack developer from Sri Lanka.</strong><br>
-  I build animated websites, WordPress plugins and WooCommerce stores.<br>
-  I also run <a href="https://happyt.lk/"><strong>Happy T</strong></a>, a stationery shop where I get to use the tools I build.
+  I build animated websites, WordPress plugins and WooCommerce stores.
 </p>
 
 <p align="center">
@@ -31,14 +30,6 @@
 - **Design and development** · Figma, Canva, Postman, Git, GitHub
 
 </details>
-
-<h3 align="center">Selected projects</h3>
-
-<p align="center">
-  <a href="https://github.com/dinurasellapperuma/bricks-child-theme-generator"><img src="./assets/bricks.svg" width="256" alt="Bricks Child Theme Generator — download a custom WordPress child theme as a ZIP"></a>
-  <a href="https://github.com/dinurasellapperuma/woocommerce-gift-option"><img src="./assets/gifts.svg" width="256" alt="WooCommerce Gift Options — offer gift wrapping and printed messages at checkout"></a>
-  <a href="https://github.com/dinurasellapperuma/happy_t_order_tracking"><img src="./assets/tracking.svg" width="256" alt="Happy T Order Tracking — track stationery deliveries in Sri Lanka"></a>
-</p>
 
 <p align="center">
   <a href="https://buymeacoffee.com/dinurasellapperuma">Buy me a coffee</a> &nbsp;·&nbsp;
